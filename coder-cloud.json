@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "testScript": "test",
+  "startScript": "dev",
+  "port": 3000,
+  "healthPath": "/api/health"
+}

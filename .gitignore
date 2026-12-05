@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Local data written by the app (recreated from the sample data on first use)
+.data/
+
+# Local config
+.env
+.env.*
+
+# Build and tool output
+dist/
+.output/
+.nitro/
+.tanstack/
+.vite/
+*.tsbuildinfo
+
+# Generated code (recreated by dev, build and typecheck)
+src/routeTree.gen.ts
+
+# Logs
+*.log
+
+# OS and editor
+.DS_Store
+.idea/
+.vscode/
