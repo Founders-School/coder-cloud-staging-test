@@ -6,6 +6,7 @@ test("formatDate writes a calendar date the same way in every time zone", () => 
   expect(formatDate("2026-12-02T23:30:00.000Z")).toBe("Dec 2, 2026");
 });
 
+// EXERCISE: this test fails on this branch. Fix src/lib/format.ts, not the test.
 test("pluralize adds an s to every count but one", () => {
   expect(pluralize(0, "student")).toBe("0 students");
   expect(pluralize(1, "student")).toBe("1 student");
